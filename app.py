@@ -100,4 +100,3 @@ def handle_message(event: Event):
         doc_address.set({"record": history})
 # 應用程序入口點
 if __name__ == "__main__":
- 
