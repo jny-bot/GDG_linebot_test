@@ -75,3 +75,4 @@ def handle_message(event: Event):
         )
 # 應用程序入口點
 if __name__ == "__main__":
+    app.run(host='0.0.0.0', port=5000)
